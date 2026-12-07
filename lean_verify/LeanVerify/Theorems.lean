@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms hippocampus_spatial_db_reentrancy_blocked
+#print axioms hippocampus_spatial_db_underpaid_rejected
+#print axioms hippocampus_spatial_db_zero_owner_rejected
+#print axioms hippocampus_spatial_db_mint_preserves_cap
+#print axioms hippocampus_spatial_db_mint_conserves_supply_diff
+end LeanVerify
